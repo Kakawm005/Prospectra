@@ -1,4 +1,4 @@
-# API Prospecta
+#Prospecta
 
 API REST em Django REST Framework para importar CSV, normalizar estabelecimentos, deduplicar leads, classificar presença de website, calcular análises e exportar resultados.
 

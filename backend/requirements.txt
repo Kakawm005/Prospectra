@@ -1,0 +1,5 @@
+Django>=6.1,<6.2
+djangorestframework>=3.18,<4
+django-cors-headers>=4.7,<5
+pandas>=2.2,<4
+numpy>=2.1,<3
